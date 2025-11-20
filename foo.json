@@ -1,0 +1,48 @@
+{
+  "main": [
+    {
+      "created_at": "2025-11-19",
+      "name": "Gym",
+      "is_done": false,
+      "completed_at": null,
+      "priority": "NORMAL"
+    },
+    {
+      "created_at": "2025-11-17",
+      "name": "Tidur siang",
+      "is_done": false,
+      "completed_at": null,
+      "priority": "NORMAL"
+    }
+  ],
+  "archived": [
+    {
+      "created_at": "2025-11-15",
+      "name": "Beli baju baru",
+      "is_done": true,
+      "completed_at": null,
+      "priority": "NORMAL"
+    },
+    {
+      "created_at": "2025-11-16",
+      "name": "Antar encui",
+      "is_done": true,
+      "completed_at": null,
+      "priority": "NORMAL"
+    },
+    {
+      "created_at": "2025-11-18",
+      "name": "Makan nasi",
+      "is_done": true,
+      "completed_at": null,
+      "priority": "URGENT"
+    },
+    {
+      "created_at": "2025-11-12",
+      "name": "Mandi pagi",
+      "is_done": true,
+      "completed_at": null,
+      "priority": "NORMAL"
+    }
+  ]
+}
