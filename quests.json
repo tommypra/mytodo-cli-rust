@@ -1,0 +1,41 @@
+{
+  "main": [
+    {
+      "created_at": "2026-01-02",
+      "name": "Cari earbuds ANC",
+      "is_done": false,
+      "completed_at": null,
+      "priority": "URGENT"
+    },
+    {
+      "created_at": "2026-01-02",
+      "name": "Beli earpad baru Sennheiser Accentum",
+      "is_done": false,
+      "completed_at": null,
+      "priority": "NORMAL"
+    }
+  ],
+  "archived": [
+    {
+      "created_at": "2025-11-25",
+      "name": "Cetak foto",
+      "is_done": true,
+      "completed_at": "2025-11-25",
+      "priority": "NORMAL"
+    },
+    {
+      "created_at": "2025-11-25",
+      "name": "Makan nasi gemuk",
+      "is_done": true,
+      "completed_at": "2025-11-25",
+      "priority": "NORMAL"
+    },
+    {
+      "created_at": "2026-01-02",
+      "name": "Beli gantungan headphone",
+      "is_done": true,
+      "completed_at": "2026-01-02",
+      "priority": "NORMAL"
+    }
+  ]
+}
